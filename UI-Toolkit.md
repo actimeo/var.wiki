@@ -36,18 +36,21 @@ Implémentation Angular2 : https://justindujardin.github.io/ng2-material/
 
 Implémentation Angular2 « officielle » : https://material.angular.io/ (alpha)
 
+Icônes associés : https://design.google.com/icons/
+
 ## Bootstrap 3
 
 Specs : http://getbootstrap.com/
 
 Implémentation Angular2 : http://valor-software.com/ng2-bootstrap/
 
+Icônes associés : http://getbootstrap.com/components/
+
 ## Bootstrap 4 (alpha)
 
 Specs : http://v4-alpha.getbootstrap.com/
 
 Implémentation Angular2 : http://valor-software.com/ng2-bootstrap/index-bs4.html
-
 
 ## PrimeFaces
 
@@ -57,3 +60,13 @@ Implémentation Angular2 : http://www.primefaces.org/primeng/
 
 Implémentation Angular2 : http://ng-lightning.github.io/ng-lightning/#/components
 
+## Icônes seuls
+
+### Monochrome
+ - https://design.google.com/icons/
+ - http://fontawesome.io/icons/
+
+### Couleur
+ - https://icons8.com/web-app/new-icons/all (monochrome et couleur) vérifier licence
+ - http://www.iconshock.com/flat-icons/
+ - http://www.iconshock.com/material-design-icons/
