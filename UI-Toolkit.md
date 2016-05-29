@@ -55,5 +55,5 @@ Implémentation Angular2 : http://www.primefaces.org/primeng/
 
 ## Lightning Design System
 
-Implémentation Angular2 : http://ng-lightning.github.io/ng-lightning/
+Implémentation Angular2 : http://ng-lightning.github.io/ng-lightning/#/components
 
