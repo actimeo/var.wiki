@@ -29,9 +29,9 @@ Pour chacune des 3 interfaces, décider quels appareils sont pris en charge parm
 
 ## Maquettes actuelles avec Bootstrap
 
- - Portal builder: http://v2.variation.fr/portal/ 
- - Organization builder : http://v2.variation.fr/organ/
- - Utilisateur : http://v2.variation.fr/
+ - Portal builder: http://v2.variation.fr/portal/ (portaluser ; portal/user)
+ - Organization builder : http://v2.variation.fr/organ/ (organuser ; organ/user)
+ - Utilisateur : http://v2.variation.fr/ (foo1 ; bar) (foo2 ; bar)
 
 ## Doc api avec ng2-material
  - Doc : http://v2.variation.fr/pgdoc/
