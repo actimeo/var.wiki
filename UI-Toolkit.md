@@ -56,9 +56,13 @@ Implémentation Angular2 : http://valor-software.com/ng2-bootstrap/index-bs4.htm
 
 Implémentation Angular2 : http://www.primefaces.org/primeng/
 
+Icônes associés : http://www.primefaces.org/sentinel/font-icons.xhtml
+
 ## Lightning Design System
 
 Implémentation Angular2 : http://ng-lightning.github.io/ng-lightning/#/components
+
+Icônes associés : https://www.lightningdesignsystem.com/resources/icons/
 
 ## Icônes seuls
 
