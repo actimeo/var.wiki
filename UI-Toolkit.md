@@ -64,10 +64,9 @@ Implémentation Angular2 : http://ng-lightning.github.io/ng-lightning/#/componen
 
 Icônes associés : https://www.lightningdesignsystem.com/resources/icons/
 
-## Icônes seuls
+## Banques d'icônes supplémentaires
 
 ### Monochrome
- - https://design.google.com/icons/
  - http://fontawesome.io/icons/
 
 ### Couleur
