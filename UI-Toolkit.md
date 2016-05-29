@@ -6,3 +6,54 @@ Choix d'un toolkit graphique pour les 3 interfaces graphiques web :
  - éditeur de la structure (organization builder)
  - interface utilisateur
 
+Contraintes : 
+
+ - open source
+ - doit être utilisable avec Angular2
+ - doit contenir certains éléments indispensables : 
+   - calendrier (fullCalendar de préférence)
+   - menu avec sous-menu (type Accordéon) adaptable à la taille de l'écran
+   - boîtes de dialogues
+   - tabs
+   - tableaux
+   - pagination
+   - alertes (messages apparaissant quelques secondes dans un angle de l'écran)
+   - tooltips (pour documenter des éléments à leur survol)
+   - charts
+   - [...]
+
+Pour chacune des 3 interfaces, décider quels appareils sont pris en charge parmi : 
+ - PC
+ - Tablette
+ - Mobile
+
+
+## Material design
+
+Specs : https://www.google.com/design/spec/material-design/
+
+Implémentation Angular2 : https://justindujardin.github.io/ng2-material/
+
+Implémentation Angular2 « officielle » : https://material.angular.io/ (alpha)
+
+## Bootstrap 3
+
+Specs : http://getbootstrap.com/
+
+Implémentation Angular2 : http://valor-software.com/ng2-bootstrap/
+
+## Bootstrap 4 (alpha)
+
+Specs : http://v4-alpha.getbootstrap.com/
+
+Implémentation Angular2 : http://valor-software.com/ng2-bootstrap/index-bs4.html
+
+
+## PrimeFaces
+
+Implémentation Angular2 : http://www.primefaces.org/primeng/
+
+## Lightning Design System
+
+Implémentation Angular2 : http://ng-lightning.github.io/ng-lightning/
+
