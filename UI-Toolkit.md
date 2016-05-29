@@ -27,6 +27,14 @@ Pour chacune des 3 interfaces, décider quels appareils sont pris en charge parm
  - Tablette
  - Mobile
 
+## Maquettes actuelles avec Bootstrap
+
+ - Portal builder: http://v2.variation.fr/portal/ 
+ - Organization builder : http://v2.variation.fr/organ/
+ - Utilisateur : http://v2.variation.fr/
+
+## Doc api avec ng2-material
+ - Doc : http://v2.variation.fr/pgdoc/
 
 ## Material design
 
