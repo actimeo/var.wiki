@@ -8,6 +8,8 @@
 
    Le login, mot de passe, groupe d'utilisateurs, sont rattachés à cette entité
 
+- les utilisateurs sont affectés à des groupes d'utilisateurs 
+- les groupes d'utilisateurs ont droit d'accès à - une liste de groupes - une liste de portails 
 
 # Dans Variation v2
 
@@ -15,4 +17,6 @@
 
  - On pourrait rattacher login, mot de passe, groupe d'utilisateurs à l'entité participant, en ayant une case à cocher [ ] pas de login pour les participants auxquels on ne voudrait pas donner l'accès au logiciel.
 
+ - on pourrait considérer que les participants/utilisateurs ont droit d'accès aux groupes dont ils sont participants
 
+ - les participants/utilisateurs auraient droit à quels portails ?
