@@ -15,5 +15,6 @@ BEGIN
   RETURN ret;
 END;
 $$;
-COMMENT ON FUNCTION schema.entity_add(prm_token integer, prm_name text) IS 'Add a new entity';
+COMMENT ON FUNCTION schema.entity_add(prm_token integer, prm_name text) 
+IS 'Add a new entity';
 ```
